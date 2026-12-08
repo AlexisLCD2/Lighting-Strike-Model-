@@ -49,3 +49,6 @@ Le calcul de tout l'éclair est fait avant l'animation, donc la fenêtre s'ouvre
 | `o` | Exposant $\eta$ de la probabilité de croissance | `1.5` |
 | `Strike` | Point de départ de l'éclair | `[(0, n // 2)]` |
 | `rtol`, `maxiter` | Précision et nombre maximal d'itérations du gradient conjugué | `1e-4`, `3000`
+
+
+https://github.com/user-attachments/assets/xxxxxxxx
