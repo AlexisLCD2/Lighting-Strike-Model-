@@ -51,4 +51,4 @@ Le calcul de tout l'éclair est fait avant l'animation, donc la fenêtre s'ouvre
 | `rtol`, `maxiter` | Précision et nombre maximal d'itérations du gradient conjugué | `1e-4`, `3000`
 
 
-https://github.com/user-attachments/assets/xxxxxxxx
+https://github.com/user-attachments/assets/eclair_video_x3.mp4
