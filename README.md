@@ -4,6 +4,11 @@ Simulation en Python de la propagation d'un éclair entre un nuage et le sol sur
 
 ## Modèle
 
+
+https://github.com/user-attachments/assets/75336fbb-0e8a-4d81-ab7d-7bcc36cb7775
+
+
+
 La grille $n \times n$ (par défaut $n = 100$) représente l'espace entre le nuage et le sol :
 
 - **Nuage** (ligne du haut) : potentiel $\varphi = 0$
@@ -51,4 +56,3 @@ Le calcul de tout l'éclair est fait avant l'animation, donc la fenêtre s'ouvre
 | `rtol`, `maxiter` | Précision et nombre maximal d'itérations du gradient conjugué | `1e-4`, `3000`
 
 
-https://github.com/user-attachments/assets/eclair_video_x3.mp4
